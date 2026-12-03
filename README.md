@@ -26,7 +26,6 @@ Quotes:
 
 ---
 
-
 ## 🎓 Technology & Education  
 
 # **I learn anything**
@@ -46,6 +45,7 @@ My main interests include:
 ## Comming Soon :>
 ## Hi there 👋
 
+---
 <!--
 **sthafdeveloper01/sthafdeveloper01** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
 
