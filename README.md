@@ -13,7 +13,7 @@
 
 ---
 
-<p align="center">
+
   ## 🎹 About Me
 
   ## I am just a Normal Person who Interest & Learning at the intersection of:
@@ -47,7 +47,7 @@
   ## Hi there 👋
 
   ---
-</p>
+
 
 <!--
 **sthafdeveloper01/sthafdeveloper01** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
