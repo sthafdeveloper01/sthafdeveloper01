@@ -1,20 +1,24 @@
 <h1 align="center">Hi, I'm Sthaford Beim Mamahit👋</h1>
 
 <p align="center">
-  <b>Informatics Students - Technology Education Learner</b>
+  <b>Just Normal Person - Technology Education Learner</b>
 </p>
 
 <p align="center">
-  <b>* <a href="https://www.linkedin.com/in/sthaford-beim-mamahit-92486640b"><img src="https://img.shields.io/badge/LinkedIn-0077B5?style=flat-square&logo=linkedin&logoColor=white"></a>
-  * <a href="mailto:12410221@student.unklab.ac.id"><img src="https://img.shields.io/badge/Email-D14836?style=flat-square&logo=gmail&logoColor=white"></a>
-  * <a href="https://instagram.com/sthfrd__"><img src="https://img.shields.io/badge/Instagram-E4405F?style=flat-square&logo=instagram&logoColor=white"></a> </b>
+  <b>
+    <a href="https://www.linkedin.com/in/sthaford-beim-mamahit-92486640b"><img src="https://img.shields.io/badge/LinkedIn-0077B5?style=flat-square&logo=linkedin&logoColor=white"></a>
+  
+   <a href="mailto:12410221@student.unklab.ac.id"><img src="https://img.shields.io/badge/Email-D14836?style=flat-square&logo=gmail&logoColor=white"></a>
+  
+   <a href="https://instagram.com/sthfrd__"><img src="https://img.shields.io/badge/Instagram-E4405F?style=flat-square&logo=instagram&logoColor=white"></a> </b>
 </p>
 
 ---
 
+<p align="center">
 ## 🎹 About Me
 
-## I am a **Informatics Student** at **Universitas Klabat**, Learning at the intersection of:
+## I am just a Normal Person who Interest & Learning at the intersection of:
 
 
 * **[Computer Science/Information Technology Education]**
@@ -28,8 +32,7 @@ Quotes:
 
 ## 🎓 Technology & Education  
 
-# **I learn anything**
-
+---
 
 My main interests include:
 
@@ -46,6 +49,8 @@ My main interests include:
 ## Hi there 👋
 
 ---
+</p>
+
 <!--
 **sthafdeveloper01/sthafdeveloper01** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
 
