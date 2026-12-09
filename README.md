@@ -44,7 +44,6 @@
   ---
 
   ## Comming Soon :>
-  ## Hi there 👋
 
   ---
 
