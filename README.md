@@ -13,39 +13,34 @@
 
 ---
 
+## 🎹 About Me
 
-  ## 🎹 About Me
-
-  ## I am just a Normal Person who Interest & Learning at the intersection of:
-
-
-  * **[Computer Science/Information Technology Education]**
+## I am just a Normal Person who Interest & Learning at the intersection of:
 
 
-  Quotes:
+* **[Computer Science/Information Technology Education]**
+* **[Informatics/Information System/Information Technology]**
 
-  > *"Computer science is no more about computers than astronomy is about telescopes." (Edsger Dijkstra)*
+---
 
-  ---
+## 🎓 Technology & Education  
 
-  ## 🎓 Technology & Education  
+---
 
-  ---
+My main interests include:
+* **[Information Technology]**
+* **[Education Technology]**
 
-  My main interests include:
+# I am currently exploring **[Information Technology in Education]**.
+
+---
+
+> *"Computer science is no more about computers than astronomy is about telescopes." (Edsger Dijkstra)*
 
 
-  * **[Information Technology]**
-  * **[Education Technology]**
+## Comming Soon :>
 
-
-  # I am currently exploring **[Information Technology in Education]**.
-
-  ---
-
-  ## Comming Soon :>
-
-  ---
+---
 
 
 <!--
